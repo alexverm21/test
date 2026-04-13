@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Тетрис</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="game-panel">
+        <h1>Тетрис</h1>
+        <canvas id="board" width="300" height="600" aria-label="Игровое поле"></canvas>
+      </section>
+
+      <aside class="sidebar">
+        <div class="card">
+          <h2>Очки</h2>
+          <p id="score">0</p>
+        </div>
+        <div class="card">
+          <h2>Уровень</h2>
+          <p id="level">1</p>
+        </div>
+        <div class="card">
+          <h2>Управление</h2>
+          <ul>
+            <li>← →: движение</li>
+            <li>↑: поворот</li>
+            <li>↓: ускорение</li>
+            <li>Пробел: падение</li>
+          </ul>
+        </div>
+        <button id="restart" type="button">Новая игра</button>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
